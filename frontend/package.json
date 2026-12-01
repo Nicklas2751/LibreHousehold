@@ -24,7 +24,7 @@
 		"@inlang/paraglide-js": "^3.2.2",
 		"@openapitools/openapi-generator-cli": "^2.43.0",
 		"@sveltejs/adapter-auto": "^9.0.0",
-		"@sveltejs/kit": "^3.4.0",
+		"@sveltejs/kit": "^3.4.1",
 		"@sveltejs/vite-plugin-svelte": "^7.3.2",
 		"@tailwindcss/vite": "^4.3.5",
 		"@types/node": "^26",
