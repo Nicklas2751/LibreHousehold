@@ -19,7 +19,7 @@
 		"paraglide": "paraglide-js compile --project ./project.inlang --outdir ./src/lib/paraglide"
 	},
 	"devDependencies": {
-		"@castlenine/svelte-qrcode": "^2.3.0",
+		"@castlenine/svelte-qrcode": "^4.0.2",
 		"@eslint/js": "^10.0.0",
 		"@inlang/paraglide-js": "^3.5.1",
 		"@openapitools/openapi-generator-cli": "^2.44.1",
